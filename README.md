@@ -31,6 +31,49 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
+### Badges from across my projects
+
+**[Patient-Outreach-Appointment-Reminder-Platform](https://github.com/saitarrun/Patient-Outreach-Appointment-Reminder-Platform)**
+
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+[![CI/CD](https://github.com/saitarrun/patient-outreach-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/saitarrun/patient-outreach-platform/actions/workflows/ci.yml)
+
+**[resilient-python](https://github.com/saitarrun/resilient-python)**
+
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![No dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)]()
+
+**[Devforge-ai](https://github.com/saitarrun/Devforge-ai)**
+
+[![npm version](https://img.shields.io/npm/v/%40saitarrunpitta%2Fdevforge-ai?style=flat-square&color=blue)](https://www.npmjs.com/package/@saitarrunpitta/devforge-ai)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js->=18.0.0-green?style=flat-square&logo=node.js)](https://nodejs.org/)
+[![SDLC Automation](https://img.shields.io/badge/SDLC-Automation-green?style=flat-square)](https://github.com/saitarrun/devforge-ai)
+
+**[Sdlc-ai-workflow](https://github.com/saitarrun/Sdlc-ai-workflow)**
+
+[![npm version](https://img.shields.io/npm/v/sdlc-ai-workflow?style=flat-square&color=blue)](https://www.npmjs.com/package/sdlc-ai-workflow)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![SDLC Automation](https://img.shields.io/badge/SDLC-Automation-green?style=flat-square)](https://github.com/saitarrun/sdlc-ai-workflow)
+[![Node.js](https://img.shields.io/badge/Node.js->=18.0.0-green?style=flat-square&logo=node.js)](https://nodejs.org/)
+
+**[LeetMap-Pro](https://github.com/saitarrun/LeetMap-Pro)**
+
+[![Live Application](https://img.shields.io/badge/Live%20App-www.leetmap--pro.com-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.leetmap-pro.com)
+[![SQL Practice Hub](https://img.shields.io/badge/SQL%20Hub-73%2B%20Companies-f59e0b?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.leetmap-pro.com/sql)
+[![DSA Patterns](https://img.shields.io/badge/DSA%20Patterns-22%20Roadmaps-10b981?style=for-the-badge&logo=git&logoColor=white)](https://www.leetmap-pro.com/patterns)
+[![MIT License](https://img.shields.io/badge/License-MIT-gray?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+**[LLM-Powered-Knowledge-Retrieval-Platform](https://github.com/saitarrun/LLM-Powered-Knowledge-Retrieval-Platform)**
+
+[![Deployment - Vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com)
+[![Architecture - Swarm](https://img.shields.io/badge/Architecture-Swarm-gold?style=for-the-badge&logo=swarm)](https://github.com/saitarrun/rag-platform)
+[![Contributors](https://img.shields.io/github/contributors/saitarrun/LLM-Powered-Knowledge-Retrieval-Platform?style=for-the-badge)](https://github.com/saitarrun/LLM-Powered-Knowledge-Retrieval-Platform/graphs/contributors)
+[![Open Issues](https://img.shields.io/github/issues/saitarrun/LLM-Powered-Knowledge-Retrieval-Platform?style=for-the-badge&color=orange)](https://github.com/saitarrun/LLM-Powered-Knowledge-Retrieval-Platform/issues)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
 ### Stats
 
 <div align="center">
